@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Reservation Form</title>
+</head>
+<body>
+
+    <h1>Assignment 3 - Travel Reservation Form</h1>
+    <hr>
+
+    <p>* denotes mandatory fields</p>
+
+    <form>
+
+        <label>Full name*:</label><br>
+        <input type="text" placeholder="FirstName LastName" required>
+        <br><br>
+
+        <label>Email address*:</label><br>
+        <input type="email" placeholder="EMAIL_ADDRESS" required>
+        <br><br>
+
+        <label>Select Tour Package*:</label><br>
+        <select required>
+            <option value="Goa">Goa</option>
+            <option value="Manali">Manali</option>
+            <option value="Shimla">Shimla</option>
+        </select>
+        <br><br>
+
+        <label>Arrival date*:</label><br>
+        <input type="date" required>
+        <br><br>
+
+        <label>Number of persons*:</label><br>
+        <input type="number" placeholder="Enter number" min="1" required>
+        <br><br>
+
+        <b>What would you want to avail?*</b>
+        <br><br>
+
+        <input type="checkbox" name="service" value="Boarding">
+        Boarding
+        <br>
+
+        <input type="checkbox" name="service" value="Fooding">
+        Fooding
+        <br>
+
+        <input type="checkbox" name="service" value="Sight seeing">
+        Sight seeing
+        <br><br>
+
+        <label>Discount Coupon code:</label><br>
+        <input type="text">
+        <br><br>
+
+        <b>Terms and conditions*</b>
+        <br><br>
+
+        <input type="radio" name="terms" value="agree" required>
+        I agree
+
+        &nbsp;&nbsp;&nbsp;
+
+        <input type="radio" name="terms" value="disagree">
+        I disagree
+
+        <br><br>
+
+        <input type="submit" value="Complete reservation">
+
+    </form>
+    <p><small>Create this reservation from with required fields and appropriate input types.</small></p>
+     <p><small><b>Figures3.</b>Travel Reservation Form Usin Pure HTML</small></p>
+</body>
+</html>

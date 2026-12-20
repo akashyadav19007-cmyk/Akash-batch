@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+</head>
+
+<body>
+
+<h1 align="center">Assignment 4 - Complex Student Admission Form</h1>
+<hr>
+
+<form>
+
+<h2>Personal Information</h2>
+
+<table cellpadding="8">
+
+<tr>
+<td><label>Full Name*:</label></td>
+<td><input type="text" required></td>
+
+<td><label>Date of Birth*:</label></td>
+<td><input type="date" required></td>
+</tr>
+
+<tr>
+<td><label>Email*:</label></td>
+<td><input type="email" required></td>
+
+<td><label>Mobile Number*:</label></td>
+<td><input type="tel" required></td>
+</tr>
+
+<tr>
+<td><label>Father Name:</label></td>
+<td><input type="text"></td>
+
+<td><label>Mother Name:</label></td>
+<td><input type="text"></td>
+</tr>
+
+<tr>
+<td>Gender:</td>
+<td colspan="3">
+<input type="radio" name="gender"> Male
+&nbsp;&nbsp;
+<input type="radio" name="gender"> Female
+&nbsp;&nbsp;
+<input type="radio" name="gender"> Other
+</td>
+</tr>
+
+<tr>
+<td>Permanent Address:</td>
+<td colspan="3">
+<textarea rows="5" cols="65"></textarea>
+</td>
+</tr>
+
+</table>
+
+<h2>Academic Information</h2>
+
+<table cellpadding="8">
+
+<tr>
+<td>Course Applying For*:</td>
+<td>
+<select required>
+<option>B.Tech</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>MCA</option>
+</select>
+</td>
+
+<td>Branch*:</td>
+<td>
+<select required>
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Mechanical</option>
+<option>Civil</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Class 10 Percentage:</td>
+<td><input type="number"></td>
+
+<td>Class 12 Percentage:</td>
+<td><input type="number"></td>
+</tr>
+
+<tr>
+<td>Preferred Study Mode:</td>
+<td colspan="3">
+<input type="radio" name="mode"> Online
+
+<input type="radio" name="mode"> Offline
+
+<input type="radio" name="mode"> Hybrid
+</td>
+</tr>
+
+</table>
+
+<h2>Skills and Interests</h2>
+
+<table cellpadding="8">
+
+<tr>
+<td>
+<input type="checkbox"> C Programming
+</td>
+
+<td>
+<input type="checkbox"> Python
+</td>
+
+<td>
+<input type="checkbox"> Java
+</td>
+</tr>
+
+<tr>
+<td>
+<input type="checkbox"> Web Development
+</td>
+
+<td>
+<input type="checkbox"> Data Analytics
+</td>
+
+<td>
+<input type="checkbox"> Cloud Computing
+</td>
+</tr>
+
+</table>
+
+<h2>Documents</h2>
+
+<table cellpadding="8">
+
+<tr>
+<td>Upload Photograph*:</td>
+<td>
+<input type="file" accept="image/*" required>
+</td>
+
+<td>Upload Resume:</td>
+<td>
+<input type="file">
+</td>
+</tr>
+
+<tr>
+<td>Statement of Purpose:</td>
+<td colspan="3">
+<textarea rows="7" cols="60"></textarea>
+</td>
+</tr>
+
+</table>
+
+<br>
+
+Challenge: Build the complete form using fieldset, legend, label and semantic HTML only.
+
+<br>
+
+<input type="checkbox" required>
+I confirm that all information provided above is correct.
+
+<br><br>
+<p><small><b>Figure4.</b>Complex Student Admission Forma Using Pure HTML.</small></p>
+<br><br>
+
+<input type="reset" value="RESET">
+
+
+<input type="submit" value="SUBMIT">
+
+</form>
+</form>
+</body>
+</html>
